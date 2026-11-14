@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "run-plus-plans"
+  },
+  "targets": {
+    "run-plus-plans": {
+      "hosting": {
+        "runeq": [
+          "runeq-co"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
