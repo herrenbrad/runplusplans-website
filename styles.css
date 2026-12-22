@@ -60,6 +60,7 @@ p{margin:0 0 1em;max-width:62ch}
 .lede{font-size:clamp(1.05rem,1.4vw,1.22rem);color:#b3c3d4;max-width:54ch;margin-bottom:34px}
 .price-note{color:#9db0c4;font-size:.92rem;line-height:1.45}
 .price-note strong{color:#fff}
+.price-note a{color:#fff;text-decoration:underline;text-decoration-color:var(--teal);text-underline-offset:3px}
 .hero-points{list-style:none;padding:0;margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px 26px;color:#8fa4ba;font-size:.92rem}
 .hero-points li{position:relative;padding-left:16px}
 .hero-points li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--teal)}
@@ -185,7 +186,7 @@ p{margin:0 0 1em;max-width:62ch}
 .plan-terms p:last-child{margin:10px 0 0}
 .plan-terms ul{margin:0;padding-left:1.1rem;color:#c3d3e2}
 .plan-terms li{margin:4px 0}
-.plan-terms a{color:var(--teal)}
+.plan-terms a:not(.button){color:var(--teal)}
 .plan-terms strong{color:#fff}
 .plan-card.is-featured{border-color:var(--teal);box-shadow:0 24px 60px -24px rgba(43,215,196,.45)}
 .plan-card .plan-tag{align-self:flex-start;margin:0 0 12px;padding:4px 12px;border-radius:99px;background:#e5f8f5;color:#0b8577!important;font-size:.8rem;font-weight:700}
